@@ -1,0 +1,5 @@
+
+# PROYECTO I: OSCILOSCOPIO DIGITAL 
+
+## I.	Resumen: 
+
