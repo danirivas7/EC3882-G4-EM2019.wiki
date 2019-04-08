@@ -1,9 +1,12 @@
 
 Objetivo: la realización de un osciloscopio digital, a través de una tarjeta de desarrollo de bajo costo y de alto rendimiento (*DEMOQE128*), y una interfaz amigable para el usuario realizada en el programa Processing. Las señales a probar en el osciloscopio digital provendrán de un generador de funciones, cuya señal será acondicionada para proteger la tarjeta.
 
+
 ## I.	Resumen: 
 
    Una vez acondicionada la señal, esta se recibe por el *DEMOQE128*, y este envía la señal a través del puerto serial empleando el protocolo *RS-232*. Sin embargo, la resolución del canal analógico es de 12 bits; por lo que se deben acomodar los 12 bits de cada canal en bytes en CodeWarrior, luego de habilitar las entradas y determinar el muestreo. Finalmente, a través de Processing se toman los bytes enviados, se arreglan nuevamente en sus 12 bits originales, y se grafican de manera que cumplan con los requisitos del proyecto.
+
+***
 
 ## II.	Presentación de equipo a producir, especificaciones:
 
@@ -33,10 +36,13 @@ Objetivo: la realización de un osciloscopio digital, a través de una tarjeta d
       
    6.	Selector de amplitud de 3 niveles: 0.3V, 1.0V, 3.0V.
       
+***
 
 ## III. Esquema del funcionamiento
 
    > *Acondicionamiento  ->  CodeWarrior  ->  Processing*
+
+***
 
 ## IV.	Funcionamiento general del Proyecto
   
@@ -79,8 +85,8 @@ Objetivo: la realización de un osciloscopio digital, a través de una tarjeta d
   
    En este programa, se desentramaron los 4 bytes recibidos para formar los 12 bits de los canales analógicos, el bit de cada canal digital y determinar el valor de cada uno. Luego de esto, se diseñó una interfaz gráfica amigable para el usuario, utilizando como base una imagen que se encuentra anexa llamada *"Osciloscopio Digital.jpg"*, encontrada en el siguiente link: 
    
-  https://publicdomainvectors.org/es/vectoriales-gratuitas/Estilizada-ilustraci%C3%B3n-de-vector-frontal-del-osciloscopio/28191.html
-   
+![Osciloscopio Modelo](https://publicdomainvectors.org/photos/mothinator-Oscilloscope.png)
+
   Un ejemplo de como se realizó el desentramado es el siguiente. Si se recibieron los bits del ejemplo anterior, se realizan las siguientes operaciones: 
   
   1. Realizo un AND de U1 con 00111111:
@@ -103,6 +109,8 @@ Objetivo: la realización de un osciloscopio digital, a través de una tarjeta d
   
   Los detalles de cómo se realizó la interfaz gráfica se encuentran descritas en el código correspondiente.  
    
+***
+
 ## V.	Modificaciones Introducidas y Justificación
   
   #### A.	Desentramado del protocolo en Processing: 
