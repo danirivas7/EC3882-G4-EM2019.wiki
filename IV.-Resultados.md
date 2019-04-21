@@ -2,21 +2,21 @@
 
 A continuación, se muestran las capturas de pantalla en el canal 1 del osciloscopio, con las distintas divisiones de tiempo.
 
-1. Tiempo de 1ms - Señal de entrada de  
+1. Tiempo de 1ms - Señal de entrada de 2Vpp y 100Hz
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
+![Tiempo de 1ms](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Tdiv%20de%201ms%20-%20Se%C3%B1al%20de%20entrada%20de%202Vpp%20y%20100Hz.PNG)
 
 **Figura 1:** Tiempo de 1ms.
 
-2. Tiempo de 10ms - Señal de entrada de  
+2. Tiempo de 10ms - Señal de entrada de 2Vpp y 100Hz  
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
+![Tiempo de 10ms](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Tdiv%20de%2010ms%20-%20Se%C3%B1al%20de%20entrada%20de%202Vpp%20y%20100Hz.PNG)
 
 **Figura 2:** Tiempo de 10ms.
 
-3. Tiempo de 100ms - Señal de entrada de  
+3. Tiempo de 100ms - Señal de entrada de 2Vpp y 10Hz  
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
+![Tiempo de 100ms](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Tdiv%20de%20100ms%20-%20Se%C3%B1al%20de%20entrada%20de%202Vpp%20y%2010Hz.PNG)
 
 **Figura 3:** Tiempo de 100ms.
 
@@ -24,21 +24,20 @@ A continuación, se muestran las capturas de pantalla en el canal 1 del oscilosc
   
 Por su parte, las capturas de pantalla en el canal 2 del osciloscopio, con las distintas divisiones de voltaje resultarían de la siguiente manera: 
 
+1. Voltaje de 0.3V - Señal de entrada de 1.5Vpp y 10Hz 
 
-1. Tiempo de 1ms - Señal de entrada de  
+![Voltaje de 0.3V](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Vdiv%20de%200.3V%20-%20Se%C3%B1al%20de%20entrada%20de%201.5Vpp%20y%2010Hz.PNG)
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
+**Figura 4:** Voltaje de 0.3V.
 
-**Figura 1:** Tiempo de 1ms.
+2. Voltaje de 1V - Señal de entrada de 2Vpp y 10Hz 
 
-2. Tiempo de 10ms - Señal de entrada de  
+![Voltaje de 1V](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Vdiv%20de%201V%20-%20Se%C3%B1al%20de%20entrada%20de%202Vpp%20y%2010Hz.PNG)
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
+**Figura 5:** Voltaje de 1V.
 
-**Figura 2:** Tiempo de 10ms.
+3. Voltaje de 3V - Señal de entrada de 3Vpp y 10Hz  
 
-3. Tiempo de 100ms - Señal de entrada de  
+![Voltaje de 3V](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Capturas%20de%20Pantalla%20-%20Osciloscopio/Vdiv%20de%203V%20-%20Se%C3%B1al%20de%20entrada%20de%202Vpp%20y%2010Hz.PNG?raw=true)
 
-![Diagrama del Proyecto](https://github.com/danirivas7/EC3882-G4-EM2019/blob/master/Diagrama%20Proyecto%201%20-%20EC3882.JPG?raw=true)
-
-**Figura 3:** Tiempo de 100ms.
+**Figura 6:** Voltaje de 3V.
