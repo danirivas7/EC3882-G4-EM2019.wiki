@@ -6,7 +6,6 @@ Objetivo: la realización de un osciloscopio digital, a través de una tarjeta d
 
    Una vez acondicionada la señal, esta se recibe por el *DEMOQE128*, y este envía la señal a través del puerto serial empleando el protocolo *RS-232*. Sin embargo, la resolución del canal analógico es de 12 bits; por lo que se deben acomodar los 12 bits de cada canal en bytes en CodeWarrior, luego de habilitar las entradas y determinar el muestreo. Finalmente, a través de Processing se toman los bytes enviados, se arreglan nuevamente en sus 12 bits originales, y se grafican de manera que cumplan con los requisitos del proyecto.
 
-***
 
 ## II.	Presentación de equipo a producir, especificaciones:
 
