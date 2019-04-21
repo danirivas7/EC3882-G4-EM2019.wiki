@@ -109,3 +109,21 @@
 
    La razón por la que se decidió cambiar es que muchas veces al shiftear a la izquierda 26 veces, ocurría un *"overflow"* (se solicitaba un dato mayor del que podía guardar un int), y el programa retornaba un int de la máxima capacidad (32 "1"s seguidos). El desentramado implementado que se explicó anteriormente no cuenta con dicho problema. 
    
+## IV. Componentes 
+
+Los componentes empleados en el proceso de acondicionar la señal son los siguientes:
+
+1. LM2940MT: Regulador de voltaje, fija a su salida 5V.
+2. LM234N: 4 Op-Amps.
+3. SN74ALS04BN: Inversor Lógico.
+4. 4 x resistencias de 15kΩ
+5. 4 x resistencias de 22kΩ
+6. 4 x resistencias de 200Ω
+7. 1 x resistencia de 330Ω
+8. 6 x diodos
+9. 1 x diodo LED
+10. 3 x capacitores de 10uF
+11. 1 x capacitor de 0,1uF
+
+
+
