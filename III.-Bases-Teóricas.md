@@ -23,12 +23,11 @@ El DEMOQE128 es un sistema de desarrollo de bajo costo, y alto rendimiento dise�
 
 RS-232 (Recommended Standard 232, o "Estándar Recomendado 232"), es una interfaz que designa una norma para el intercambio de datos binarios serie entre un DTE (equipo terminal de datos, como por ejemplo una computadora), y un DCE (equipo de comunicación de datos, por ejemplo un módem). En la figura 3, se ilustra cómo se maneja este protocolo. En la figura 4, se muestran los pines del conector RS-232. 
 
+![](http://perso.wanadoo.es/pictob/imagenes/serialdatattl.gif)
 
-Figura 3: Protocolo RS-232.
+**Figura 3**: Protocolo RS-232.
 
-Figura 4: Pines de salida del protocolo RS-232.
-
-Freescale CodeWarrior
+### IV. Freescale CodeWarrior
 
 CodeWarrior es una herramienta basada en un entorno IDE, desarrollado por Metrowerks, CodeWarrior integra edición de archivos, compilación optimizada, simulación de código, depuración y programación de diferentes dispositivos tales como el MPU, MCU, DSP, entre otros. Este programa trae la versatilidad de programar en lenguaje ensamblador, C, C++, e incluso permite combinaciones de código en los tres tipos mencionados.
 
