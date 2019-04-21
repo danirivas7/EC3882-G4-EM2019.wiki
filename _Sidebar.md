@@ -1,12 +1,12 @@
 
-## PROYECTO I: OSCILOSCOPIO DIGITAL 
+## OSCILOSCOPIO DIGITAL 
 
-### I.	Introducción:
+### I.	Introducción
 
-### II.	Bases Teóricas:
+### II.	Bases Teóricas
  
-### III. Metodología:
+### III. Metodología
 
-### IV.	Resultados:
+### IV.	Resultados
 
-### V.	Conclusiones:
+### V.	Conclusiones
