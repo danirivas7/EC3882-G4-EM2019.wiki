@@ -1,4 +1,4 @@
-##I.   Objetivo
+## I.   Objetivo
 
    El objetivo es la realización de un juego llamado “Guitar Heroes USB”, que consistirá en que se le solicita al jugador que toque alguna cuerda de una guitarra eléctrica, y si lo hace correctamente, se detectará a través de un micrófono por medio de las frecuencias de las cuerdas. La interfaz se realizará a través del programa Processing, y se tomarán las muestras a través de una tarjeta de desarrollo de bajo costo y de alto rendimiento (DEMOQE128). Las muestras tomadas serán filtradas a través de un filtro tipo FIR de orden 16. 
 
