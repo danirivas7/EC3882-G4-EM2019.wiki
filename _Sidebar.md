@@ -1,25 +1,25 @@
 
 ## OSCILOSCOPIO DIGITAL 
 
-### I.	Introducción
+### I.	Introducción (P1)
 
-### II.	Bases Teóricas
+### II.	Bases Teóricas (P1)
  
-### III. Metodología
+### III. Metodología (P1)
 
-### IV.	Resultados
+### IV.	Resultados (P1)
 
-### V.	Conclusiones
+### V.	Conclusiones (P1)
 
 
 ## FILTRO FIR Y GUITAR HERO 
 
-### I.	Introducción
+### I.	Introducción (P2)
 
-### II.	Bases Teóricas
+### II.	Bases Teóricas (P2)
  
-### III. Metodología
+### III. Metodología (P2)
 
-### IV.	Resultados
+### IV.	Resultados (P2)
 
-### V.	Conclusiones
+### V.	Conclusiones (P2)
