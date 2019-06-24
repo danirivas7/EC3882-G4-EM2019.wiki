@@ -1,0 +1,7 @@
+El proyecto resultó ser una experiencia interesante para el aprendizaje de los filtros digitales, además de utilizar un sensor y directamente procesar las señales provenientes de este para una aplicación divertida e interactiva. Ambas partes del proyecto funcionaron, pero se podrían haber expandido con facilidad.
+
+En el caso del filtro, no se encontró la oportunidad para probar el máximo número de coeficientes permitido por este, aunque sí se logró un buen número de coeficientes en la corrida definitiva. Durante el transcurso del proyecto se propusieron varias mejoras para el código, pero muchas se descartaron dada la necesidad de simplificar el código resultante (como, por ejemplo, aprovechar los coeficientes simétricos que tiene este tipo de filtro).
+
+En el caso del Guitar Hero, no se encontró la oportunidad de expandir un poco más las canciones que este podría generar, limitándonos a "Highway to Hell", de ACDC. Además, para el resultado final se empleó principalmente una cuerda a pesar de estar capacitado para poder usarlas todas. No obstante, la aplicación funcionó correctamente con el diseño planteado.
+
+En general, las condiciones bajo las que se realizó este proyecto sin duda afectaron el desarrollo del mismo, pero se lograron superar la mayor parte de los obstáculos para obtener un producto final que cumpliera con las características planteadas en el diseño planteado del mismo.
